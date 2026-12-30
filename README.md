@@ -1,1 +1,1 @@
-$agentFolder = (Get-Location).Path
+$startupFolder = [Environment]::GetFolderPath('Startup')
